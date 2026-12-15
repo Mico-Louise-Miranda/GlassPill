@@ -1,0 +1,39 @@
+@tailwind base; 
+@tailwind components;
+@tailwind utilities;
+
+:root {
+    font-family: Inter, system-ui, sans-serif;
+    color: #f4f4f5;
+    background: #09090b;
+    color-scheme: dark;
+
+    font-synthesis: none;
+    text-rendering: optimizedLegibility;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+
+}
+
+* {
+     box-sizing: border-box;
+    
+     }
+
+html, body, 
+#root {
+    width: 100%;
+    min-height: 100%;
+    margin: 0;
+
+}
+
+body {
+    min-width: 320px;
+    min-height: 100vh;
+
+}
+
+button {
+    font: inherit;
+}
